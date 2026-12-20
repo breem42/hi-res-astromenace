@@ -47,7 +47,7 @@ The 32-bit presets also require the matching i686 compiler and Ninja on the conf
 Clone the repository, or use **File > Open Folder** in VS Code to open an existing checkout:
 
 ```sh
-git clone https://github.com/breem42/astromenace.git
+git clone https://github.com/breem42/hi-res-astromenace.git
 ```
 
 Download the matching prebuilt dependency archive from the [AstroMenace Windows dependencies releases](https://github.com/viewizard/astromenace-windows-prebuilt-dependencies/releases/tag/v3), then extract its folder into the project root, beside `CMakeLists.txt`:
